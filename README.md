@@ -12,6 +12,7 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivanshwho/Problem-Solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3871-count-commas-in-range-ii](https://github.com/Shivanshwho/Problem-Solving/tree/master/3871-count-commas-in-range-ii) |
 ## Greedy
 |  |
 | ------- |
