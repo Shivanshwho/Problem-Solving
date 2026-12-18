@@ -9,6 +9,7 @@ Collection of LeetCode questions
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivanshwho/Problem-Solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3838-weighted-word-mapping](https://github.com/Shivanshwho/Problem-Solving/tree/master/3838-weighted-word-mapping) |
+| [3862-find-the-smallest-balanced-index](https://github.com/Shivanshwho/Problem-Solving/tree/master/3862-find-the-smallest-balanced-index) |
 | [3978-unique-middle-element](https://github.com/Shivanshwho/Problem-Solving/tree/master/3978-unique-middle-element) |
 ## Math
 |  |
@@ -38,4 +39,8 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [3978-unique-middle-element](https://github.com/Shivanshwho/Problem-Solving/tree/master/3978-unique-middle-element) |
+## Prefix Sum
+|  |
+| ------- |
+| [3862-find-the-smallest-balanced-index](https://github.com/Shivanshwho/Problem-Solving/tree/master/3862-find-the-smallest-balanced-index) |
 <!---LeetCode Topics End-->
