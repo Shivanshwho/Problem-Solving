@@ -14,6 +14,7 @@ Collection of LeetCode questions
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivanshwho/Problem-Solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3871-count-commas-in-range-ii](https://github.com/Shivanshwho/Problem-Solving/tree/master/3871-count-commas-in-range-ii) |
+| [3894-traffic-signal-color](https://github.com/Shivanshwho/Problem-Solving/tree/master/3894-traffic-signal-color) |
 ## Greedy
 |  |
 | ------- |
@@ -26,8 +27,10 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [3838-weighted-word-mapping](https://github.com/Shivanshwho/Problem-Solving/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/Shivanshwho/Problem-Solving/tree/master/3894-traffic-signal-color) |
 ## Simulation
 |  |
 | ------- |
 | [3838-weighted-word-mapping](https://github.com/Shivanshwho/Problem-Solving/tree/master/3838-weighted-word-mapping) |
+| [3894-traffic-signal-color](https://github.com/Shivanshwho/Problem-Solving/tree/master/3894-traffic-signal-color) |
 <!---LeetCode Topics End-->
