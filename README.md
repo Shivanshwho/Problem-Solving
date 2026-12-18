@@ -8,6 +8,7 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivanshwho/Problem-Solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+| [3838-weighted-word-mapping](https://github.com/Shivanshwho/Problem-Solving/tree/master/3838-weighted-word-mapping) |
 ## Math
 |  |
 | ------- |
@@ -21,4 +22,12 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivanshwho/Problem-Solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
+## String
+|  |
+| ------- |
+| [3838-weighted-word-mapping](https://github.com/Shivanshwho/Problem-Solving/tree/master/3838-weighted-word-mapping) |
+## Simulation
+|  |
+| ------- |
+| [3838-weighted-word-mapping](https://github.com/Shivanshwho/Problem-Solving/tree/master/3838-weighted-word-mapping) |
 <!---LeetCode Topics End-->
