@@ -7,6 +7,7 @@ Collection of LeetCode questions
 ## Array
 |  |
 | ------- |
+| [2594-minimum-time-to-repair-cars](https://github.com/Shivanshwho/Problem-Solving/tree/master/2594-minimum-time-to-repair-cars) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/Shivanshwho/Problem-Solving/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3838-weighted-word-mapping](https://github.com/Shivanshwho/Problem-Solving/tree/master/3838-weighted-word-mapping) |
 | [3842-toggle-light-bulbs](https://github.com/Shivanshwho/Problem-Solving/tree/master/3842-toggle-light-bulbs) |
@@ -50,4 +51,8 @@ Collection of LeetCode questions
 |  |
 | ------- |
 | [3842-toggle-light-bulbs](https://github.com/Shivanshwho/Problem-Solving/tree/master/3842-toggle-light-bulbs) |
+## Binary Search
+|  |
+| ------- |
+| [2594-minimum-time-to-repair-cars](https://github.com/Shivanshwho/Problem-Solving/tree/master/2594-minimum-time-to-repair-cars) |
 <!---LeetCode Topics End-->
